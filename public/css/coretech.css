@@ -1,0 +1,213 @@
+/* Identidad visual de CoreTech */
+
+:root {
+    --ct-fondo: #0f172a;
+    --ct-oscuro: #080c14;
+    --ct-superficie: #1e293b;
+    --ct-principal: #3b82f6;
+    --ct-secundario: #60a5fa;
+    --ct-texto: #f8fafc;
+    --ct-borde: #334155;
+}
+
+/* Estilos generales */
+
+body.bg-dark {
+    background-color: var(--ct-fondo) !important;
+    color: var(--ct-texto);
+    font-family: system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    letter-spacing: -0.5px;
+}
+
+/* Colores personalizados */
+
+.text-primary {
+    color: var(--ct-principal) !important;
+}
+
+.text-info {
+    color: var(--ct-secundario) !important;
+}
+
+.bg-black {
+    background-color: var(--ct-oscuro) !important;
+}
+
+.border-secondary {
+    border-color: var(--ct-borde) !important;
+}
+
+/* Menú de navegación */
+
+.navbar {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+.navbar .nav-link {
+    margin: 0 8px;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:not(.disabled):hover {
+    color: var(--ct-secundario);
+}
+
+/* Tarjetas */
+
+.card.bg-black {
+    background-color: var(--ct-superficie) !important;
+}
+
+.card {
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--ct-principal) !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Botones */
+
+.btn-primary {
+    --bs-btn-bg: #2563eb;
+    --bs-btn-border-color: #2563eb;
+    --bs-btn-hover-bg: #1d4ed8;
+    --bs-btn-hover-border-color: #1d4ed8;
+    --bs-btn-active-bg: #1e40af;
+    --bs-btn-active-border-color: #1e40af;
+
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.btn-outline-light {
+    border-radius: 8px;
+}
+
+/* Preguntas frecuentes */
+
+.accordion {
+    --bs-accordion-bg: var(--ct-superficie);
+    --bs-accordion-color: var(--ct-texto);
+    --bs-accordion-border-color: var(--ct-borde);
+    --bs-accordion-btn-color: var(--ct-texto);
+    --bs-accordion-active-bg: #172e4d;
+    --bs-accordion-active-color: var(--ct-secundario);
+}
+
+/* Pie de página */
+
+footer {
+    letter-spacing: 0.3px;
+}
+
+/* Diseño responsive */
+
+@media (max-width: 576px) {
+    .display-3,
+    .display-4 {
+        font-size: 2.2rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.4rem !important;
+    }
+
+    main.container {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+}
+
+/* Imágenes del catálogo */
+
+.producto-imagen {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 6px 6px 0 0;
+}
+
+/* Paginación del catálogo */
+
+.pagination {
+    --bs-pagination-color: #60a5fa;
+    --bs-pagination-bg: #1e293b;
+    --bs-pagination-border-color: #334155;
+
+    --bs-pagination-hover-color: #ffffff;
+    --bs-pagination-hover-bg: #334155;
+    --bs-pagination-hover-border-color: #334155;
+
+    --bs-pagination-active-color: #ffffff;
+    --bs-pagination-active-bg: #2563eb;
+    --bs-pagination-active-border-color: #2563eb;
+
+    --bs-pagination-disabled-color: #64748b;
+    --bs-pagination-disabled-bg: #0f172a;
+    --bs-pagination-disabled-border-color: #334155;
+}
+
+/* Ficha individual del producto */
+
+.producto-detalle-imagen {
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.breadcrumb a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #93c5fd;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    .producto-detalle-imagen {
+        height: 300px;
+        padding: 20px;
+    }
+}
+
+.carrito-imagen {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.carrito-cantidad {
+    width: 80px;
+    min-width: 70px;
+}
